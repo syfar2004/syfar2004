@@ -8,6 +8,7 @@ I'm a Software Engineering undergraduate... And a game lover... 👾
 - Java
 - JavaScript
 - HTML/CSS
+- Dart
 - SQLite
 - Git
 - GD Script
