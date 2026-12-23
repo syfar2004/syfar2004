@@ -4,6 +4,7 @@ I'm a Software Engineering undergraduate... And a game lover... 👾
 
 ## 💻 Technologies
 
+- Python
 - Java
 - JavaScript
 - HTML/CSS
